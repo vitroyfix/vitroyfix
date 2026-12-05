@@ -1,5 +1,5 @@
 <a href="https://github.com/vitroyfix">
-  <img src="./assets/header.svg" width="100%" alt="Peter Wangimwa — Full-Stack Engineer, Cybersecurity Analyst, IoT" />
+  <img src="./assets/header.svg" width="100%" alt="Peter Wangimwa — Full-Stack, Security, Media and Streams" />
 </a>
 
 <div align="center">
@@ -20,10 +20,10 @@
 
 I'm **Peter**, a full-stack engineer and cybersecurity analyst from **Nairobi, Kenya** 🇰🇪.
 
-I build systems **end-to-end**: Django and GraphQL APIs, Next.js frontends, browser extensions, M-Pesa payment flows, and firmware on ESP32 boards. Then I **attack them** to see what breaks.
+I build systems **end-to-end**: Django and GraphQL APIs, Next.js frontends, browser extensions, M-Pesa payment flows, Android apps, and byte-level video tooling. Then I **attack them** to see what breaks.
 
-- 🔭 &nbsp;Building **[Media Bridge](https://github.com/vitroyfix/video-extension)** and **[Pasagate](https://github.com/vitroyfix/pasagate)**
-- 🌱 &nbsp;Learning cloud security architecture and advanced CTFs
+- 🔭 &nbsp;Shipping **[Streamcraft](https://github.com/vitroyfix/streamcraft)**, **[SafeScan](https://github.com/vitroyfix/safescan)** and **[Media Bridge](https://github.com/vitroyfix/video-extension)**
+- 🌱 &nbsp;Going deeper on Rust, video containers, and cloud security
 - 🤝 &nbsp;Open to freelance, contract, internships, and OSS collaboration
 
 > *Architecture first. Security always. Ship when it's right.*
@@ -39,9 +39,9 @@ base:  Nairobi, KE
 focus:
   - full-stack web
   - offensive security
+  - video & streaming
+  - health tech
   - payments / fintech
-  - browser extensions
-  - IoT & embedded
 
 status: open_to_work
 ```
@@ -66,6 +66,32 @@ status: open_to_work
 ![Chrome](https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg.wasm-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![HLS · DASH](https://img.shields.io/badge/HLS_·_DASH-30363d?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 [Streamcraft](https://github.com/vitroyfix/streamcraft) &nbsp;<sub>`new`</sub>
+
+**Inspect, repair, and pack MPEG-TS and MP4 streams at the byte level.** It finds the PTS/DTS jumps that freeze a remuxed video, removes them, and remuxes with no re-encoding. Python is the reference; the TypeScript and Rust ports must match it byte for byte, and CI checks that they do.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![MPEG-TS](https://img.shields.io/badge/MPEG--TS_·_MP4-30363d?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 [SafeScan](https://github.com/vitroyfix/safescan) &nbsp;<sub>`hackathon`</sub>
+
+**Right patient, right record.** Patient identification for a Nairobi hospital. QR receipts and NFC wristbands carry a random token, never patient data. Staff scan, the patient reads back their name and birth date, and only then can records be added. Every scan and override is audited.
+
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NFC · QR](https://img.shields.io/badge/NFC_·_QR-30363d?style=flat-square)
 
 </td>
 </tr>
@@ -133,7 +159,7 @@ status: open_to_work
 <table>
 <tr>
 <td align="center" width="140"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=py,ts,js,bash&perline=8" alt="Python, TypeScript, JavaScript, Bash" /></td>
+<td><img src="https://skillicons.dev/icons?i=py,ts,js,rust,kotlin,bash&perline=8" alt="Python, TypeScript, JavaScript, Rust, Kotlin, Bash" /></td>
 </tr>
 <tr>
 <td align="center"><b>Backend</b></td>
@@ -141,7 +167,7 @@ status: open_to_work
 </tr>
 <tr>
 <td align="center"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite&perline=8" alt="Next.js, React, Tailwind CSS, Vite" /></td>
+<td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,electron,androidstudio&perline=8" alt="Next.js, React, Tailwind CSS, Vite, Electron, Android Studio" /></td>
 </tr>
 <tr>
 <td align="center"><b>Infra</b></td>
